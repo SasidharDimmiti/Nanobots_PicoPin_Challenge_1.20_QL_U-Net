@@ -131,8 +131,8 @@ requirements.txt                              Python packages
 
 ## Team
 
-Team Nanobots, Group A
+Team Nanobots
 
 | Team | University |
 |---|---|
-| Group A | Oklahoma State University |
+| Nanobots | Oklahoma State University |
