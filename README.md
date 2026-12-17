@@ -1,7 +1,7 @@
 # PicoPin
 ### Finding every atom column in a STEM image, to about one hundredth of an angstrom
 
-**Team Nanobots (Group A) · Machine Learning for Microscopy Hackathon 3 · Challenge 1.20**
+**Team Nanobots · Machine Learning for Microscopy Hackathon 3 · Challenge 1.20**
 Oklahoma State University
 
 PicoPin looks at a simulated microscope image of layered β-In₂Se₃ and returns the position of every atom column
@@ -71,7 +71,7 @@ wake it up.
 The app marks the atoms in an image and shows the distances. To run it on your own computer:
 
 ```bash
-pip install -r requirements-app.txt
+pip install -r requirements.txt
 streamlit run app.py
 ```
 
@@ -130,8 +130,6 @@ requirements.txt                              Python packages
 - **AI assistance:** Claude was used for code review, cleanup and documentation, and to write `predict.py` and the demo app.
 
 ## Team
-
-Team Nanobots
 
 | Team | University |
 |---|---|
