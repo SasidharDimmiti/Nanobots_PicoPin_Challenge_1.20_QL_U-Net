@@ -65,7 +65,10 @@ with a GPU. It needs the organisers' dataset, which is **not included** here.
 
 ## Demo app
 
-A simple app that marks the atoms in an image and shows the distances. It runs on your own computer:
+**[Open the PicoPin app](https://picopin-nanobots.streamlit.app)**: nothing to install. If it is asleep, click the button to
+wake it up.
+
+The app marks the atoms in an image and shows the distances. To run it on your own computer:
 
 ```bash
 pip install -r requirements-app.txt
@@ -75,6 +78,9 @@ streamlit run app.py
 Choose a sample or upload an image, then press **Find atoms**. The three samples are synthetic pictures that show how
 the app works. They are not a test of accuracy: on the clean sample, the vdW gap reads about 4 pm too high. The results
 above come from the 150 test images.
+
+The app colours the atoms as In, outer Se or middle Se. The networks do not recognise elements: the type comes from the
+atom's place in the five-layer sheet (Se, In, Se, In, Se), so it is right only for β-In₂Se₃.
 
 ## Is the score real?
 
@@ -121,7 +127,7 @@ requirements.txt                              Python packages
 - **Starting code:** `QL_unet.py` is adapted from the organisers' `STO_unet.py`. The changes are listed at the top of the file.
 - **Atomap**, used for comparison: M. Nord et al., *Advanced Structural and Chemical Imaging* 3, 9 (2017),
   [doi:10.1186/s40679-017-0042-5](https://doi.org/10.1186/s40679-017-0042-5).
-- **AI assistance:** Claude was used for code review, cleanup and documentation.
+- **AI assistance:** Claude was used for code review, cleanup and documentation, and to write `predict.py` and the demo app.
 
 ## Team
 
